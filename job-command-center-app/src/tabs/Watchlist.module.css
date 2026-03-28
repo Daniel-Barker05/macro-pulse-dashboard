@@ -1,0 +1,177 @@
+.watchlist {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.controls {
+  display: flex;
+  gap: 1rem;
+  background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+  border: 1px solid #374151;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.inputGroup {
+  display: flex;
+  gap: 0.5rem;
+  flex: 1;
+  min-width: 300px;
+}
+
+.input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  background: #111827;
+  border: 1px solid #374151;
+  border-radius: 0.5rem;
+  color: #e1e8ed;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.9rem;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.1);
+}
+
+.button,
+.resetButton {
+  padding: 0.75rem 1.5rem;
+  border: 1px solid #374151;
+  border-radius: 0.5rem;
+  background: linear-gradient(90deg, #3b82f6, #1e40af);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: 'Instrument Sans', sans-serif;
+}
+
+.button:hover,
+.resetButton:hover {
+  background: linear-gradient(90deg, #60a5fa, #3b82f6);
+  border-color: #60a5fa;
+  transform: translateY(-1px);
+}
+
+.resetButton {
+  background: linear-gradient(90deg, #6b7280, #4b5563);
+  border-color: #6b7280;
+}
+
+.resetButton:hover {
+  background: linear-gradient(90deg, #9ca3af, #6b7280);
+}
+
+.loading {
+  padding: 2rem;
+  text-align: center;
+  color: #9ca3af;
+  background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+  border: 1px solid #374151;
+  border-radius: 0.75rem;
+}
+
+.table {
+  background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+  border: 1px solid #374151;
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.header {
+  display: grid;
+  grid-template-columns: 80px 100px 120px 200px 50px;
+  gap: 1rem;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid #374151;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #9ca3af;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 80px 100px 120px 200px 50px;
+  gap: 1rem;
+  padding: 1rem;
+  border-bottom: 1px solid #1f2937;
+  align-items: center;
+  transition: background 0.2s;
+}
+
+.row:hover {
+  background: rgba(96, 165, 250, 0.05);
+}
+
+.col1,
+.col2,
+.col3,
+.col4,
+.col5 {
+  display: flex;
+  align-items: center;
+}
+
+.symbol {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 600;
+  color: #60a5fa;
+}
+
+.price {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 500;
+  color: #e1e8ed;
+}
+
+.removeBtn {
+  padding: 0.35rem 0.5rem;
+  background: rgba(239, 68, 68, 0.15);
+  color: #ef4444;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  border-radius: 0.35rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 600;
+}
+
+.removeBtn:hover {
+  background: rgba(239, 68, 68, 0.25);
+  border-color: #ef4444;
+}
+
+@media (max-width: 1200px) {
+  .header,
+  .row {
+    grid-template-columns: 70px 90px 100px 1fr 40px;
+  }
+
+  .col4 {
+    min-width: 100px;
+  }
+}
+
+@media (max-width: 768px) {
+  .controls {
+    flex-direction: column;
+  }
+
+  .inputGroup {
+    min-width: auto;
+  }
+
+  .header,
+  .row {
+    grid-template-columns: 60px 80px 90px 1fr 30px;
+    gap: 0.5rem;
+    padding: 0.75rem;
+  }
+}

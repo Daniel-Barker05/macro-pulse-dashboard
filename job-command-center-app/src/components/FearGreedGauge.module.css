@@ -1,0 +1,24 @@
+.gauge {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.svg {
+  width: 150px;
+  height: 150px;
+}
+
+.value {
+  font-size: 24px;
+  font-weight: 700;
+  fill: #60a5fa;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.label {
+  font-size: 12px;
+  fill: #9ca3af;
+  font-family: 'Instrument Sans', sans-serif;
+}

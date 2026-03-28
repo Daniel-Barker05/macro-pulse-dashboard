@@ -1,0 +1,33 @@
+.form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.input {
+  flex: 1;
+  padding: 0.5rem 1rem;
+  background: #111827;
+  border: 1px solid #374151;
+  border-radius: 0.35rem;
+  color: #e1e8ed;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #60a5fa;
+}
+
+.button {
+  padding: 0.5rem 1rem;
+  background: linear-gradient(90deg, #3b82f6, #1e40af);
+  border: none;
+  border-radius: 0.35rem;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.button:hover {
+  background: linear-gradient(90deg, #60a5fa, #3b82f6);
+}
