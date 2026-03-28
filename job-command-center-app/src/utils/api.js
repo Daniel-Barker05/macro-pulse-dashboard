@@ -1,6 +1,6 @@
 // API service for all data fetching
 
-const API_BASE = process.env.NODE_ENV === 'production' ? '' : 'http://localhost:5001'
+const API_BASE = process.env.NODE_ENV === 'production' ? 'https://macro-pulse-backend.onrender.com' : 'http://localhost:5001'
 
 // Yahoo Finance
 export const getYahooChart = async (symbol, range = '1mo', interval = '1d') => {
